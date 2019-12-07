@@ -14,4 +14,4 @@ There are a number of SIMBL plugins to enhance a number of applications.
 # Development
 For more information about developing plugins that use SIMBL, you can try following the tutorial. You could also skip to the troubleshooting section.
 
-If you are interested in modifying a particular Cocoa application, read the Armchair Guide to Cocoa Reverse Engineering.
+If you are interested in modifying a particular Cocoa application, read the [Armchair Guide to Cocoa Reverse Engineering](An-Armchair-Guide-To-Cocoa-Reverse-Engineering).
