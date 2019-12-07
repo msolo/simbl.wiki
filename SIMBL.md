@@ -2,6 +2,10 @@ SIMBL is the SIMple Bundle Loader.
 
 It enables various plugins like PithHelmet to run in Cocoa applications such as Safari.
 
+# Current Release
+
+https://github.com/msolo/simbl/releases/tag/SIMBL-0.9.9
+
 # Installing SIMBL Plugins
 
 Most plugins should come with an installer, however it's easy to do it yourself.
